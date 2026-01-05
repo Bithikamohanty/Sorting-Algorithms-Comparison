@@ -40,14 +40,14 @@ Designed as a **reproducible benchmark tool**.
 
 1. Clone the repo:
 
-bash
+1.1 bash
 git clone https://github.com/Bithikamohanty/Sorting-Algorithms-Comparison.git
-cd Sorting-Algorithms-Comparison
+1.2. cd Sorting-Algorithms-Comparison
 
 2. Create and activate a virtual environment:
 
-python -m venv venv
-venv\Scripts\activate  # Windows
+2.1. python -m venv venv
+2.2. venv\Scripts\activate  
 
 
 3. Install dependencies:
